@@ -1,0 +1,29 @@
+{
+  "name": "deepseek-orchestrator",
+  "version": "2.0.0",
+  "description": "Orchestrate local DeepSeek Harness (dsh headless) for coding tasks with independent verification and real-time multi-platform token usage monitoring (Antigravity + DeepSeek + Codex/ChatGPT).",
+  "author": {
+    "name": "ChenDucd",
+    "url": "https://github.com/ChenDucd"
+  },
+  "homepage": "https://github.com/ChenDucd/deepseek-orchestrator",
+  "repository": "https://github.com/ChenDucd/deepseek-orchestrator",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "DeepSeek Orchestrator",
+    "shortDescription": "Delegate coding to DeepSeek Harness & monitor live token usage across Antigravity, DeepSeek, and Codex/ChatGPT.",
+    "longDescription": "Operates as an orchestrator and verifier that routes substantive coding tasks to local DeepSeek Harness (dsh headless) with session-resumed rework loops, and ships a real-time MCP App dashboard tracking exact per-model token usage across Antigravity, DeepSeek Harness, and OpenAI Codex/ChatGPT.",
+    "developerName": "ChenDucd",
+    "category": "Developer Tools",
+    "brandColor": "#4F8CFF",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg",
+    "capabilities": [
+      "DeepSeek Harness coding delegation",
+      "Real-time multi-platform token monitor",
+      "MCP App UI (STDIO & Streamable HTTP)"
+    ],
+    "defaultPrompt": "打开实时 Token 用量监控面板，查看 Antigravity、DeepSeek 和 Codex/ChatGPT 各模型的实时 Token 消耗。"
+  }
+}

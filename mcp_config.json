@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "usage-monitor": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/mcp-app/server.mjs",
+        "--data-dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}

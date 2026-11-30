@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "deepseek-orchestrator-usage": {
+      "command": "node",
+      "args": [
+        "./mcp-app/server.mjs"
+      ],
+      "env_vars": [
+        "DSH_HOME",
+        "CODEX_HOME",
+        "DSH_APP_DIR",
+        "DSH_ENABLE_CODER_TOOL",
+        "DSH_ALLOWED_WORKSPACES"
+      ]
+    }
+  }
+}

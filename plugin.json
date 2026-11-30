@@ -1,0 +1,18 @@
+{
+  "name": "deepseek-orchestrator",
+  "displayName": "DeepSeek Orchestrator",
+  "version": "2.0.0",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "ChenDucd",
+    "url": "https://github.com/ChenDucd"
+  },
+  "homepage": "https://github.com/ChenDucd/deepseek-orchestrator",
+  "repository": "https://github.com/ChenDucd/deepseek-orchestrator",
+  "description": "Multi-host orchestrator plugin for Antigravity, OpenAI Codex, and ChatGPT MCP Apps: delegates substantive coding tasks to local DeepSeek Harness (dsh headless) with independent verification, and provides a real-time MCP App dashboard tracking exact per-model token usage across Antigravity, DeepSeek, and Codex/ChatGPT.",
+  "suggestedPrompts": [
+    "在当前项目实现一个新功能模块，由 DeepSeek 编写代码并由你审查和跑测试验收",
+    "打开实时 Token 用量监控面板，查看 Antigravity、DeepSeek 和 Codex/ChatGPT 各模型消耗",
+    "排查当前项目的报错根因，确认方案后委派 DeepSeek 修复并回归验证"
+  ]
+}

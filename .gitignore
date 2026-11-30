@@ -1,0 +1,8 @@
+node_modules/
+mcp-app/node_modules/
+*.log
+*.tmp
+usage-cache*.json
+deepseek-usage.jsonl
+.DS_Store
+Thumbs.db
